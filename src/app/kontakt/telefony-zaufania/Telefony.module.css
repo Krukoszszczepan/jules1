@@ -1,0 +1,278 @@
+.telefonySection {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.headerRow {
+    display: flex;
+    align-items: center;
+}
+
+.headerRow h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.8rem;
+    color: white;
+    margin: 0;
+}
+
+.iconGlobal {
+    color: #a855f7;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 1.05rem;
+    max-width: 800px;
+    line-height: 1.5;
+    margin-top: 0.5rem;
+}
+
+.searchBox {
+    display: flex;
+    align-items: center;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+    gap: 0.75rem;
+    max-width: 600px;
+}
+
+.searchBox:focus-within {
+    border-color: #a855f7;
+}
+
+.searchIcon {
+    color: #94a3b8;
+}
+
+.searchInput {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.05rem;
+    outline: none;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.card {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    transition: all 0.2s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    background: rgba(30, 41, 59, 0.9);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.iconCircle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.callActionButton {
+    display: flex;
+}
+
+.callLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #10b981;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition: background-color 0.2s;
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2);
+}
+
+.callLink:hover {
+    background: #059669;
+}
+
+.cardContent {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.cardContent h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: white;
+    line-height: 1.3;
+}
+
+.numberDisplay {
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0.5rem 0;
+    font-family: monospace;
+}
+
+.cardContent p {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Kolory tagów */
+.card-blue::before {
+    background-color: #3b82f6;
+}
+
+.card-blue .iconCircle {
+    color: #3b82f6;
+    background-color: rgba(59, 130, 246, 0.1);
+}
+
+.card-blue .numberDisplay {
+    color: #60a5fa;
+}
+
+.card-pink::before {
+    background-color: #ec4899;
+}
+
+.card-pink .iconCircle {
+    color: #ec4899;
+    background-color: rgba(236, 72, 153, 0.1);
+}
+
+.card-pink .numberDisplay {
+    color: #f472b6;
+}
+
+.card-red::before {
+    background-color: #ef4444;
+}
+
+.card-red .iconCircle {
+    color: #ef4444;
+    background-color: rgba(239, 68, 68, 0.1);
+}
+
+.card-red .numberDisplay {
+    color: #fca5a5;
+}
+
+.card-yellow::before {
+    background-color: #eab308;
+}
+
+.card-yellow .iconCircle {
+    color: #eab308;
+    background-color: rgba(234, 179, 8, 0.1);
+}
+
+.card-yellow .numberDisplay {
+    color: #fde047;
+}
+
+.card-orange::before {
+    background-color: #f97316;
+}
+
+.card-orange .iconCircle {
+    color: #f97316;
+    background-color: rgba(249, 115, 22, 0.1);
+}
+
+.card-orange .numberDisplay {
+    color: #fdba74;
+}
+
+.card-green::before {
+    background-color: #10b981;
+}
+
+.card-green .iconCircle {
+    color: #10b981;
+    background-color: rgba(16, 185, 129, 0.1);
+}
+
+.card-green .numberDisplay {
+    color: #6ee7b7;
+}
+
+.card-gray::before {
+    background-color: #64748b;
+}
+
+.card-gray .iconCircle {
+    color: #64748b;
+    background-color: rgba(100, 116, 139, 0.1);
+}
+
+.card-gray .numberDisplay {
+    color: #94a3b8;
+}
+
+.card-slate::before {
+    background-color: #0f172a;
+}
+
+.card-slate .iconCircle {
+    color: #94a3b8;
+    background-color: rgba(15, 23, 42, 0.5);
+}
+
+.card-slate .numberDisplay {
+    color: #e2e8f0;
+}
+
+.emptyState {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem;
+    color: #64748b;
+    font-size: 1.1rem;
+    background: rgba(30, 41, 59, 0.3);
+    border-radius: 12px;
+    border: 1px dashed rgba(255, 255, 255, 0.1);
+}

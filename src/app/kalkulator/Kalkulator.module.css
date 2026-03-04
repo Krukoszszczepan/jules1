@@ -1,0 +1,162 @@
+.dashboardSection {
+    padding: 1rem;
+}
+
+.headerRow {
+    margin-bottom: 2.5rem;
+}
+
+.headerRow h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 2rem;
+    color: #1a237e;
+    margin: 0 0 0.5rem 0;
+}
+
+.iconPrimary {
+    color: #1a237e;
+}
+
+.subtitle {
+    color: #546e7a;
+    font-size: 1.1rem;
+    max-width: 800px;
+    line-height: 1.5;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 1.5rem;
+}
+
+.toolCard {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-left: 6px solid #ccc;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.toolCard:hover:not(.disabledCard) {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.toolCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.8), transparent);
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+}
+
+.toolCard:hover::before {
+    opacity: 1;
+}
+
+.cardGreen {
+    border-left-color: #4caf50;
+}
+
+.cardBlue {
+    border-left-color: #2196f3;
+}
+
+.cardPurple {
+    border-left-color: #9c27b0;
+}
+
+.cardAmber {
+    border-left-color: #ff9800;
+}
+
+.disabledCard {
+    opacity: 0.6;
+    cursor: not-allowed;
+    filter: grayscale(0.5);
+}
+
+.toolIcon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #f5f7fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.5rem;
+    flex-shrink: 0;
+}
+
+.cardGreen .toolIcon {
+    color: #4caf50;
+    background-color: #e8f5e9;
+}
+
+.cardBlue .toolIcon {
+    color: #2196f3;
+    background-color: #e3f2fd;
+}
+
+.cardPurple .toolIcon {
+    color: #9c27b0;
+    background-color: #f3e5f5;
+}
+
+.cardAmber .toolIcon {
+    color: #ff9800;
+    background-color: #fff3e0;
+}
+
+.toolContent {
+    flex: 1;
+}
+
+.toolContent h3 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.15rem;
+    color: #263238;
+}
+
+.toolContent p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #78909c;
+    line-height: 1.4;
+}
+
+.toolArrow {
+    margin-left: 1rem;
+    color: #cfd8dc;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.toolCard:hover:not(.disabledCard) .toolArrow {
+    transform: translateX(5px);
+    color: #1a237e;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .headerRow h2 {
+        font-size: 1.5rem;
+    }
+}

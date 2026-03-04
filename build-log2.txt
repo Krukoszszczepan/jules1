@@ -1,0 +1,26 @@
+ÔÜá `eslint` configuration in next.config.ts is no longer supported. See more info here: https://nextjs.org/docs/app/api-reference/cli/next#next-lint-options
+ÔÜá Invalid next.config.ts options detected: 
+ÔÜá     Unrecognized key(s) in object: 'eslint'
+ÔÜá See more info here: https://nextjs.org/docs/messages/invalid-next-config
+Ôľ▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./src/app/kalkulator/page.tsx:1:1
+Module not found: Can't resolve '../../page.module.css'
+> 1 | import styles from "../../page.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import AIAssistant from "@/components/AIAssistant";
+  3 | import Sidebar from "@/components/Sidebar";
+  4 | import Omnibox from "@/components/Omnibox";
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./src/app/kalkulator/page.tsx:1:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)

@@ -1,0 +1,396 @@
+.kalkulatorSection {
+    padding: 1rem;
+}
+
+.headerRow {
+    margin-bottom: 2rem;
+}
+
+.headerRow h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.8rem;
+    color: #1a237e;
+    margin: 0 0 0.5rem 0;
+}
+
+.iconPrimary {
+    color: #1a237e;
+}
+
+.subtitle {
+    color: #546e7a;
+    font-size: 1.05rem;
+    max-width: 800px;
+    line-height: 1.5;
+}
+
+.goBack {
+    margin-bottom: 1rem;
+}
+
+.backLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #546e7a;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.backLink:hover {
+    color: #1a237e;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cardAmber {
+    border-top-color: #ffb300;
+}
+
+.cardRed {
+    border-top-color: #f44336;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.iconBox {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.iconBoxAmber {
+    background: linear-gradient(135deg, #ffca28, #ff8f00);
+}
+
+.iconBoxRed {
+    background: linear-gradient(135deg, #ef5350, #c62828);
+}
+
+.cardTitle h3 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.3rem;
+    color: #263238;
+}
+
+.cardTitle p {
+    margin: 0;
+    color: #78909c;
+    font-size: 0.95rem;
+}
+
+/* FORMULARZE ODSETEK */
+.formRow {
+    display: flex;
+    gap: 1rem;
+}
+
+.formRow>div {
+    flex: 1;
+}
+
+.formGroup {
+    margin-bottom: 1.25rem;
+}
+
+.formGroup label {
+    display: block;
+    font-weight: 600;
+    color: #37474f;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.inputField {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: #263238;
+    transition: all 0.2s;
+    background-color: #fafbfc;
+}
+
+.inputField:focus {
+    outline: none;
+    border-color: #ffb300;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(255, 179, 0, 0.1);
+}
+
+.hint {
+    font-size: 0.8rem;
+    color: #90a4ae;
+    margin-top: 0.4rem;
+}
+
+.resultBox {
+    margin-top: 1rem;
+    background-color: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.resultRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    color: #5d4037;
+    font-size: 0.95rem;
+}
+
+.resultRowSum {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px dashed #ffca28;
+    color: #3e2723;
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.moneyText {
+    color: #ef6c00;
+}
+
+.totalMoney {
+    font-size: 1.6rem;
+    color: #d84315;
+    font-weight: 800;
+}
+
+.errorText {
+    color: #c62828;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* MODUL ZUS */
+.searchWrapper {
+    position: relative;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #90a4ae;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.5rem;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #f44336;
+    box-shadow: 0 0 0 3px rgba(244, 67, 54, 0.1);
+}
+
+.zusListWrapper {
+    flex: 1;
+    overflow-y: auto;
+    min-height: 200px;
+    max-height: 250px;
+    background: white;
+    border: 1px solid #eceff1;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.zusItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #f5f7fa;
+    transition: background 0.1s;
+}
+
+.zusItem:last-child {
+    border-bottom: none;
+}
+
+.zusItem:hover {
+    background-color: #fff3e0;
+}
+
+.zusCategory {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #e53935;
+    text-transform: uppercase;
+}
+
+.zusDesc {
+    margin: 0.2rem 0 0 0;
+    font-size: 0.85rem;
+    color: #455a64;
+    line-height: 1.3;
+}
+
+.zusActions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.4rem;
+    min-width: 70px;
+}
+
+.zusPercent {
+    font-weight: 700;
+    color: #d32f2f;
+    font-size: 0.9rem;
+}
+
+.addBtn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.addBtn:hover {
+    background-color: #c62828;
+}
+
+.selectedZusWrapper {
+    background-color: #fafafa;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 1rem;
+    flex: 1;
+}
+
+.selectedZusWrapper h4 {
+    margin: 0 0 1rem 0;
+    font-size: 0.95rem;
+    color: #37474f;
+}
+
+.emptyState {
+    color: #90a4ae;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.noResults {
+    text-align: center;
+    padding: 2rem;
+    color: #90a4ae;
+    font-size: 0.9rem;
+}
+
+.selectedList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.selectedList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ffcc80;
+    border-radius: 6px;
+    border-left: 4px solid #f57c00;
+}
+
+.selDesc {
+    font-size: 0.85rem;
+    color: #3e2723;
+    line-height: 1.2;
+}
+
+.delBtn {
+    background: none;
+    border: none;
+    color: #d32f2f;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.delBtn:hover {
+    text-decoration: underline;
+}
+
+.resultBoxSum {
+    margin-top: 1.5rem;
+    background-color: #ffebee;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #b71c1c;
+    font-size: 1.1rem;
+}
+
+.resultBoxSum strong {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.infoBottom {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: #78909c;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    line-height: 1.4;
+}

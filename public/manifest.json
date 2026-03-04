@@ -1,0 +1,16 @@
+{
+    "name": "ZDS Asystent PRO",
+    "short_name": "ZDS PRO",
+    "description": "Elitarne narzędzie dla Funkcjonariuszy Dochodzeniowo-Śledczych z wbudowaną biblioteką procedur.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0a0c10",
+    "theme_color": "#0f172a",
+    "icons": [
+        {
+            "src": "/favicon.ico",
+            "sizes": "64x64",
+            "type": "image/x-icon"
+        }
+    ]
+}

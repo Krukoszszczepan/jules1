@@ -1,0 +1,312 @@
+.cudzoziemcySection {
+    padding: 1rem;
+}
+
+.headerRow {
+    margin-bottom: 2rem;
+}
+
+.headerRow h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.8rem;
+    color: #1a237e;
+    margin: 0 0 0.5rem 0;
+}
+
+.iconPrimary {
+    color: #1a237e;
+}
+
+.subtitle {
+    color: #546e7a;
+    font-size: 1.05rem;
+    max-width: 800px;
+    line-height: 1.5;
+}
+
+.goBack {
+    margin-bottom: 1rem;
+}
+
+.backLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #546e7a;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.backLink:hover {
+    color: #1a237e;
+}
+
+.filterBar {
+    margin-bottom: 2rem;
+}
+
+.searchWrapper {
+    position: relative;
+    max-width: 600px;
+}
+
+.searchIcon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #90a4ae;
+}
+
+.searchInput {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem;
+    border: 1px solid #cfd8dc;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-family: inherit;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    transition: all 0.2s;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #3f51b5;
+    box-shadow: 0 4px 12px rgba(63, 81, 181, 0.15);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* LISTA KRAJÓW */
+.countryList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.countryCard {
+    background-color: white;
+    border: 1px solid #eceff1;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.countryCard:hover {
+    border-color: #9fa8da;
+    background-color: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.countryCardActive {
+    background-color: #e8eaf6;
+    border-color: #3f51b5;
+    border-left: 6px solid #3f51b5;
+}
+
+.countryHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.flagPlaceholder {
+    width: 40px;
+    height: 40px;
+    background-color: #c5cae9;
+    color: #283593;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.countryCardActive .flagPlaceholder {
+    background-color: #3f51b5;
+    color: white;
+}
+
+.countryHeader h3 {
+    margin: 0;
+    color: #263238;
+    font-size: 1.15rem;
+}
+
+.emptyState {
+    padding: 2rem;
+    text-align: center;
+    color: #78909c;
+    font-style: italic;
+}
+
+/* SZCZEGÓŁY */
+.detailsView {
+    background-color: white;
+    border-radius: 12px;
+    min-height: 500px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.placeholderView {
+    height: 100%;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    text-align: center;
+    color: #90a4ae;
+}
+
+.placeholderView p {
+    margin-top: 1rem;
+    max-width: 400px;
+    line-height: 1.5;
+}
+
+.detailsContent {
+    padding: 0;
+}
+
+.countryBanner {
+    background: linear-gradient(135deg, #1a237e, #3949ab);
+    padding: 2.5rem 2rem;
+    color: white;
+}
+
+.countryBanner h2 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.sectionBlock {
+    padding: 2rem;
+    border-bottom: 1px solid #eceff1;
+}
+
+.sectionBlock:last-child {
+    border-bottom: none;
+}
+
+.sectionBlock h4 {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #263238;
+    font-size: 1.25rem;
+    margin: 0 0 1.5rem 0;
+}
+
+.sectionIcon {
+    color: #f44336;
+}
+
+.docList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.docItem {
+    display: flex;
+    gap: 1rem;
+    background-color: #fafafa;
+    border-left: 4px solid #f44336;
+    padding: 1.25rem;
+    border-radius: 0 8px 8px 0;
+}
+
+.docIcon {
+    color: #e57373;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+}
+
+.docItem strong {
+    display: block;
+    font-size: 1.1rem;
+    color: #37474f;
+    margin-bottom: 0.5rem;
+}
+
+.docItem p {
+    margin: 0;
+    color: #546e7a;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.translatorGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.translatorCard {
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    padding: 1.25rem;
+    background-color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.translatorCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: #4caf50;
+}
+
+.translatorCard h5 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+    color: #2e7d32;
+}
+
+.translatorPhone {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #263238;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+}
+
+.translatorNote {
+    font-size: 0.85rem;
+    color: #78909c;
+}
+
+.procedureBox {
+    background-color: #fff3e0;
+    border: 1px solid #ffe082;
+    padding: 1.5rem;
+    border-radius: 8px;
+    color: #5d4037;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}

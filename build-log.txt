@@ -1,0 +1,29 @@
+Ôľ▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./src/components/AIAssistant.tsx:5:1
+Module not found: Can't resolve 'ai/react'
+  3 | import { useState } from "react";
+  4 | import { Bot, Send, X, AlertCircle } from "lucide-react";
+> 5 | import { useChat } from "ai/react";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 | import styles from "./AIAssistant.module.css";
+  7 |
+  8 | export default function AIAssistant() {
+
+
+
+Import trace:
+  Server Component:
+    ./src/components/AIAssistant.tsx
+    ./src/app/page.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./src/components/AIAssistant.tsx:5:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)

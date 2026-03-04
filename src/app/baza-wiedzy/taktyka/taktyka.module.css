@@ -1,0 +1,214 @@
+.encyclopediaLayout {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+    height: calc(100vh - 220px);
+}
+
+.moduleList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 350px;
+    flex-shrink: 0;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+/* Custom scrollbar for module list */
+.moduleList::-webkit-scrollbar {
+    width: 6px;
+}
+
+.moduleList::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 4px;
+}
+
+.moduleList::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.moduleBtn {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(20, 20, 25, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+    color: var(--text-primary);
+}
+
+.moduleBtn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.moduleBtn.active {
+    background: rgba(59, 130, 246, 0.15);
+    /* Accent tint */
+    border-color: rgba(59, 130, 246, 0.4);
+}
+
+.moduleIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-secondary);
+}
+
+.active .moduleIcon {
+    background: var(--accent-primary);
+    color: white;
+}
+
+.moduleText {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.moduleTitle {
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+}
+
+.active .moduleTitle {
+    color: var(--accent-light);
+}
+
+.moduleDesc {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.chevron {
+    color: var(--text-muted);
+    opacity: 0;
+    transform: translateX(-5px);
+    transition: all 0.2s ease;
+}
+
+.moduleBtn:hover .chevron,
+.active .chevron {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.active .chevron {
+    color: var(--accent-light);
+}
+
+.contentDisplay {
+    flex: 1;
+    padding: 2.5rem;
+    overflow-y: auto;
+    border-radius: 16px;
+    background: rgba(15, 15, 20, 0.7);
+}
+
+/* Custom scrollbar for content display */
+.contentDisplay::-webkit-scrollbar {
+    width: 8px;
+}
+
+.contentDisplay::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 4px;
+}
+
+.contentDisplay::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+}
+
+.contentHeader {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contentHeader h3 {
+    font-size: 1.8rem;
+    color: var(--accent-primary);
+    margin-bottom: 0.5rem;
+}
+
+.contentHeader p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+/* Base HTML styles generated from Data */
+.htmlContent h3 {
+    font-size: 1.4rem;
+    color: var(--text-primary);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.htmlContent h3:first-child {
+    margin-top: 0;
+}
+
+.htmlContent h4 {
+    font-size: 1.1rem;
+    color: var(--accent-light);
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.htmlContent .content-block {
+    padding: 1.5rem;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    border-left: 4px solid var(--accent-primary);
+    margin-bottom: 1.5rem;
+}
+
+.htmlContent .warning-block {
+    background: rgba(239, 68, 68, 0.05);
+    border-left-color: var(--status-warning);
+}
+
+.htmlContent p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.htmlContent ul,
+.htmlContent ol {
+    color: var(--text-secondary);
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.htmlContent li {
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+}
+
+.htmlContent strong {
+    color: var(--text-primary);
+}
+
+.htmlContent .warning-text {
+    color: var(--status-warning);
+    font-weight: 600;
+}

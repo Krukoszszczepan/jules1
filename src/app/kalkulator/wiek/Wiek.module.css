@@ -1,0 +1,124 @@
+.wiekSection {
+    background: rgba(30, 41, 59, 0.4);
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.headerRow {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.iconPrimary {
+    color: #eab308;
+}
+
+.headerRow h2 {
+    margin: 0;
+    color: white;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-top: 0.5rem;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.inputGroup label {
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+.dateInput {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+    max-width: 300px;
+}
+
+.dateInput:focus {
+    border-color: #10b981;
+}
+
+.resultsCard {
+    background: rgba(15, 23, 42, 0.6);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.resultSection {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.resultSection:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.resultLabel {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+}
+
+.resultValue {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.highlight {
+    color: #10b981;
+    font-weight: 800;
+}
+
+.otherUnits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.unitBox {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.unitValue {
+    display: block;
+    font-size: 1.3rem;
+    color: #60a5fa;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.unitName {
+    color: #94a3b8;
+    font-size: 0.85rem;
+}

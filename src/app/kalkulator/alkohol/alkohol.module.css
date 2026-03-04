@@ -1,0 +1,300 @@
+.kalkulatorSection {
+    padding: 1rem;
+}
+
+.headerRow {
+    margin-bottom: 2rem;
+}
+
+.headerRow h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.8rem;
+    color: #1a237e;
+    margin: 0 0 0.5rem 0;
+}
+
+.iconPrimary {
+    color: #1a237e;
+}
+
+.subtitle {
+    color: #546e7a;
+    font-size: 1.05rem;
+    max-width: 800px;
+    line-height: 1.5;
+}
+
+.goBack {
+    margin-bottom: 1rem;
+}
+
+.backLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #546e7a;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.backLink:hover {
+    color: #1a237e;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid;
+}
+
+.cardBlue {
+    border-top-color: #2196f3;
+}
+
+.cardGreen {
+    border-top-color: #4caf50;
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.iconBox {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.iconBoxBlue {
+    background: linear-gradient(135deg, #42a5f5, #1e88e5);
+}
+
+.iconBoxGreen {
+    background: linear-gradient(135deg, #66bb6a, #43a047);
+}
+
+.cardTitle h3 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.4rem;
+    color: #263238;
+}
+
+.cardTitle p {
+    margin: 0;
+    color: #78909c;
+    font-size: 0.95rem;
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.inputGroup label {
+    font-weight: 600;
+    color: #37474f;
+    font-size: 0.95rem;
+}
+
+.dateInput,
+.numberInput {
+    padding: 0.75rem 1rem;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    width: 100%;
+    color: #263238;
+    background-color: white;
+    transition: all 0.2s;
+}
+
+.dateInput:focus,
+.numberInput:focus {
+    outline: none;
+    border-color: #2196f3;
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.1);
+}
+
+.separator {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #90a4ae;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.emptyState {
+    text-align: center;
+    color: #78909c;
+    padding: 4rem 1rem;
+    background-color: #f5f7fa;
+    border-radius: 8px;
+    border: 1px dashed #cfd8dc;
+    font-size: 1.05rem;
+}
+
+.alertRolled {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.resultContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.statBox {
+    background-color: #e3f2fd;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.statLabel {
+    color: #1565c0;
+    font-weight: 600;
+}
+
+.statVal {
+    color: #0d47a1;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.estimationBox h4,
+.diagnosticBox h4 {
+    margin: 0 0 1rem 0;
+    color: #37474f;
+    font-size: 1.1rem;
+}
+
+.rangeViewer {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+}
+
+.rangeItem,
+.rangeItemMain {
+    flex: 1;
+    background-color: #f5f7fa;
+    border-radius: 8px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+
+.rangeItemMain {
+    background-color: #e8f5e9;
+    border-color: #81c784;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.rangeTitle {
+    font-size: 0.85rem;
+    color: #78909c;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.rangeItemMain .rangeTitle {
+    color: #2e7d32;
+}
+
+.rangeValue {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #263238;
+}
+
+.rangeItemMain .rangeValue {
+    color: #1b5e20;
+    font-size: 2.2rem;
+}
+
+.diagnosticBox {
+    background-color: #fff8e1;
+    border-left: 5px solid #ffb300;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.phaseLabel {
+    font-weight: 700;
+    color: #f57f17;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.phaseDesc {
+    color: #5d4037;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.phaseDescWarning {
+    color: #c62828;
+    margin: 1rem 0 0 0;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+@media (max-width: 600px) {
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .rangeViewer {
+        flex-direction: column;
+    }
+
+    .rangeItemMain {
+        transform: scale(1);
+    }
+}
